@@ -1,0 +1,8 @@
+.plain { overflow-y: auto; }
+.plain main { max-width: 40rem; margin: 0 auto; padding: 12vh 24px 30vh; transition: opacity 0.8s; }
+.holding .plain main { opacity: 0.12; }
+.plain h2 { font-size: 1rem; font-weight: 400; font-style: italic; color: var(--soft); margin: 5rem 0 0; }
+.plain h3 { font-size: 1.7rem; font-weight: 400; margin: 2.4rem 0 0; }
+.plain article > p { margin: 0.2rem 0 1rem; }
+.plain .line { display: block; margin: 0.7rem 0; }
+.plain .line small { color: #a87418; }

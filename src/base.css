@@ -1,0 +1,16 @@
+:root {
+	--paper: #f4f1ea;
+	--ink: #3d424b;
+	--soft: #737883;
+	--line: #b9bcc0;
+	--serif: 'EB Garamond', 'Iowan Old Style', Palatino, Georgia, serif;
+	--slow: cubic-bezier(0.3, 0, 0.2, 1);
+}
+html { font: 18px/1.5 var(--serif); color: var(--ink); -webkit-text-size-adjust: 100%; }
+#view, #panels { position: fixed; inset: 0; }
+#panels { pointer-events: none; }
+#panels > * { pointer-events: auto; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit; border-radius: 0; }
+button:focus-visible, a:focus-visible { outline: 1.5px solid currentColor; outline-offset: 4px; }
+[tabindex='-1']:focus { outline: none; }
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }

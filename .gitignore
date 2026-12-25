@@ -1,0 +1,9 @@
+node_modules
+dist
+shots
+*.pdf
+.DS_Store
+.venv
+__pycache__
+public/figures/figure-11-1.jpg
+public/figures/figure-21-1.jpg

@@ -1,0 +1,13 @@
+[
+	{ "id": "arriving", "name": "Arriving", "about": "Why ask what consciousness is like with nothing in it, and what the asking could be for.", "chapters": ["intro"] },
+	{ "id": "rest", "name": "Rest", "about": "The body lets go, the noise settles, and nothing more needs doing.", "chapters": ["1", "2", "3", "12", "13", "14"] },
+	{ "id": "clarity", "name": "Clear waking", "about": "Bright, open and awake, with things simply as they are.", "chapters": ["4", "5", "7", "9", "10", "18"] },
+	{ "id": "fullness", "name": "Fullness and nothing", "about": "Joy without a reason; emptiness that is not a lack.", "chapters": ["15", "16", "17"] },
+	{ "id": "body-space", "name": "Body and space", "about": "Weight, edges and center come loose.", "chapters": ["6", "11", "23", "24"] },
+	{ "id": "night", "name": "Night", "about": "Awareness that stays through dreams and dreamless sleep.", "chapters": ["20", "21"] },
+	{ "id": "time", "name": "Time", "about": "Change without a clock, and a stillness that carries on.", "chapters": ["22", "33"] },
+	{ "id": "self", "name": "Self", "about": "Who is watching, once the watcher is seen through.", "chapters": ["8", "19", "25", "29"] },
+	{ "id": "nondual", "name": "Not two", "about": "The line between knower and known goes missing.", "chapters": ["26", "27", "28"] },
+	{ "id": "knowing", "name": "Awareness itself", "about": "What it is, whether it is an experience at all, and what is left to ask.", "chapters": ["30", "31", "32", "34"] },
+	{ "id": "returning", "name": "Returning", "about": "What a culture of consciousness might look like.", "chapters": ["epilogue"] }
+]

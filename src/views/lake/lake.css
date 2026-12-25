@@ -1,0 +1,47 @@
+.lake canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+.lake canvas:active { cursor: grabbing; }
+.lake .words { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.word { position: absolute; left: 0; top: 0; will-change: transform, opacity; text-align: center; text-shadow: 0 0 5px var(--paper), 0 0 10px var(--paper), 0 0 20px var(--paper), 0 0 30px var(--paper); }
+.word.quote, .word.name { pointer-events: auto; }
+.word.quote { width: max-content; max-width: 15.5rem; font-size: 1.08rem; line-height: 1.26; text-wrap: balance; }
+.word.quote i { font-style: normal; opacity: 0; filter: blur(5px); transition: opacity 1.3s var(--slow), filter 1.6s var(--slow); }
+.word.quote.in i { opacity: 1; filter: none; }
+.word.quote small { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: #a87418; opacity: 0; transition: opacity 1.6s 1.4s var(--slow); }
+.word.quote.in small { opacity: 0.85; }
+.word.quote small em { display: none; }
+.above .word.quote small em { display: inline; color: var(--soft); }
+.above .word.quote { font-size: 0.98rem; line-height: 1.18; max-width: 11.5rem; font-style: italic; color: #2f4b58; }
+.above .word.quote i { font-style: italic; }
+.word.quote:not(.in) { pointer-events: none; }
+.word.quote:hover { text-decoration: underline; text-decoration-color: #d9a441; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.word.name { width: max-content; max-width: 9.5rem; font-style: italic; font-size: 0.98rem; line-height: 1.12; color: #4d5a66; }
+.word.name:not(.in) { visibility: hidden !important; }
+.word.name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.above .word.name { font-style: normal; font-size: 0.86rem; max-width: 8.2rem; line-height: 1.05; color: var(--ink); }
+.word.region { font-size: clamp(1.05rem, 1.7vw, 1.4rem); line-height: 24px; font-style: italic; color: #fffdf8; text-shadow: 0 0 4px rgb(60 80 95 / 0.6), 0 0 12px rgb(60 80 95 / 0.55); white-space: nowrap; }
+.dusk .word { --paper: #56618c; color: #f9f6ee; }
+.dusk .word.quote small { color: #ffd68f; }
+.still .word { transition: opacity 3s; }
+
+.compass { position: absolute; right: 22px; top: 50%; height: 190px; width: 18px; margin-top: -95px; container-type: size; color: var(--ink); transition: opacity 1.4s var(--slow), color 1.2s; }
+.compass .line { position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px solid currentColor; opacity: 0.45; }
+.compass button { position: absolute; left: 50%; width: 36px; height: 36px; margin: -18px; }
+.compass button::before { content: ''; position: absolute; left: 13px; right: 13px; top: 50%; border-top: 1px solid currentColor; }
+.compass button span { position: absolute; right: 30px; top: 50%; transform: translateY(-50%); font-style: italic; font-size: 0.92rem; white-space: nowrap; opacity: 0; transition: opacity 0.6s; text-shadow: 0 0 6px var(--paper), 0 0 14px var(--paper); }
+.compass:hover button span, .compass button:focus-visible span { opacity: 1; }
+.compass .dot { position: absolute; left: 50%; top: 0; width: 11px; height: 11px; margin: -5.5px; border-radius: 50%; background: currentColor; pointer-events: none; }
+.below .compass { color: #dbe9e8; }
+.below .compass button span { text-shadow: none; }
+.nothing .compass { color: #b8b2a4; }
+.still .compass, .reading .compass, .opening .compass, .listing .compass { opacity: 0; }
+.reading .compass, .listing .compass { pointer-events: none; }
+.still .words { opacity: 0; transition: opacity 5s; }
+.words { transition: opacity 1.2s; }
+.opening .words, .listing .words { opacity: 0; }
+.tune { position: absolute; right: 60px; top: 12px; width: 280px; max-height: calc(100dvh - 24px); overflow-y: auto; z-index: 5; }
+@media (max-width: 700px) {
+	.word.quote { max-width: 12.5rem; font-size: 1rem; }
+	.word.name { font-size: 0.86rem; max-width: 6.5rem; }
+	.above .word.name { font-size: 0.8rem; }
+	.compass { right: 12px; }
+}
